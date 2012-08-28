@@ -1,1 +1,0 @@
-* Consulta: que posibilidad tenemos de utilizar este desarrollo para iniciarse en la programación. En INTA no hay cursos (hasta donde conozco) de programación. Quizás deberíamos pensar en pedirle a Mauricio si el estaría en condiciones de dar un curso. Si esto es una idea descabellada se quita y ya.
