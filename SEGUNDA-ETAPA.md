@@ -1,8 +1,8 @@
 # Tareas
 
 A ordenar por prioridad.
-
-
+/
+/
 ## FASE 1 (depuración) Fecha inicio:___ Duración aproximada: ___
 _______________________________________________________________________________
 ## 1 - Permitir colores sin RGB
@@ -15,8 +15,8 @@ http://munsell-to-rgb.blogspot.com.ar/).
 
 Según prefiera el usuario por 10, 20 o 50 filas.
 
-
-
+/
+/
 ## FASE 2 (versión 1.0?) Fecha inicio:___ Duración aproximada: ___
 ________________________________________________________________________________
 
@@ -54,8 +54,8 @@ Cada campo de horizonte, calicata, análisis, puede tener asociado el nombre del
 método con el que se obtuvo el dato. El usuario puede definir perfiles
 predeterminados para cuando se cargan nuevos datos.
 
-
-
+/
+/
 ## FASE 3 (?) Fecha inicio:___ Duración aproximada: ___
 _________________________________________________________________________________
 
