@@ -3,7 +3,7 @@
 ## Fase 1 (depuración)
 
 * Fecha de inicio: 3/9/12
-* Duración aproximada: 6 días
+* Duración aproximada: 30 horas
 
 ### 1 - Permitir colores sin RGB
 
@@ -18,7 +18,7 @@ Según prefiera el usuario por 10, 20 o 50 filas.
 ## Fase 2 (versión 1.0?)
 
 * Fecha inicio: 10/9/12
-* Duración aproximada: 40 días
+* Duración aproximada: 160 horas
 
 ### 3 - Proyectos
 
@@ -56,7 +56,7 @@ predeterminados para cuando se cargan nuevos datos.
 ## Fase 3 (?)
 
 * Fecha inicio: 5/11/2012
-* Duración aproximada: 55 días
+* Duración aproximada: 220 horas
 
 ### 7 - Unidad cartográfica
 
