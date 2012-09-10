@@ -17,6 +17,8 @@ Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/f1e60cedb917591287
 
 Según prefiera el usuario por 10, 20 o 50 filas.
 
+Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/d0682bc68b99df7f00478384cce0d6a4240620e3)
+
 ## Fase 2 (versión 1.0?)
 
 * Fecha inicio: 10/9/12
