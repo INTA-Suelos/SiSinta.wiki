@@ -11,6 +11,8 @@ Implica estimar colores cercanos para el esquema gráfico del perfil, o ir
 completando las equivalencias (tal vez colaborando con este blog:
 http://munsell-to-rgb.blogspot.com.ar/).
 
+Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/f1e60cedb917591287c982df0853da4513eff47f)
+
 ### 2 - Paginar la lista de perfiles
 
 Según prefiera el usuario por 10, 20 o 50 filas.
