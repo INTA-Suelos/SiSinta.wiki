@@ -32,6 +32,8 @@ Los perfiles pueden pertenecer a proyectos. Estos tienen:
 * Descripción: detallada, con un mini editor
 * Cita típica: template de cómo citar al proyecto
 
+Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/60c9a2cc6f75478798e49b0d81f3ea20f52dc64b)
+
 ### 4 - Grupos de usuarios
 
 Crear grupos (equivalente a los roles) donde puedan participar usuarios y
@@ -45,6 +47,8 @@ acceso para dichos objetos:
   perfiles dentro de ese grupo. También puede agregar usuarios al grupo.
 * Un usuario administrador puede hacer cualquier cosa (como crear otros
   administradores).
+
+Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/1f1e7e1873bd51bb575201e4cfb159a81ef12df4)
 
 ### 5 - Notificaciones por email
 
@@ -90,6 +94,10 @@ del perfil.
 Una serie incluye varios perfiles (con el mismo nombre), pero sólo uno de ellos
 es modal. El número es único dentro de una Serie. Cada serie tiene una foto
 característica, seleccionada entre los adjuntos de los perfiles.
+
+Listo: [commit](https://github.com/INTA-Suelos/SiSinta/commit/60c9a2cc6f75478798e49b0d81f3ea20f52dc64b)
+
+#### Vista de Series
 
 Desde una serie se puede ir al mapa de la unidad cartográfica a la que
 pertenece en GeoINTA.
