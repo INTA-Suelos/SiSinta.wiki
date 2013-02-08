@@ -1,4 +1,4 @@
-# Integración con R
+## Integración con R
 
 Posibilidad de correr codigo de R sobre una seleccion de perfiles, con botones.
 Por ej. Seleccionamos perfiles a partir de una búsqueda, y boton en menu (?) que diga: "analisis de parentesco". Corre un script sobre la seleccion, y muestra una salida grafica. 
@@ -9,7 +9,7 @@ Sobre una seleccion de perfiles, tener una ventana abajo (en comic sans), con un
 Una solucion es integrar algo, por ejemplo: Shiny
 http://www.rstudio.com/shiny/
 
-# Visualización espacial
+## Visualización espacial
 
 Sería interesante en la ventana de búsqueda un mapa con el los puntos del resultado de la busqueda. 
 En este caso se podría usar algo como geoserver, o mapserver para simplemente visualizar la distribución espacial de la búsqueda.
