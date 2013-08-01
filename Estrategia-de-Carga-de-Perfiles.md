@@ -4,11 +4,14 @@ En este apartado deberíamos ir diseñando un esquema de carga de la informació
 
 Quizás podríamos dividir los temas de la siguiente manera
 ### 0 Situación actual  
-@dariorodriguez Podrías describir esto?
+
 * Qué información se está cargando?
+
+
 La carga arrancó al N de la prov de Bs as. Hay algunos mosaicos que no se cargaron porque se están organizando las fichas. Al día de hoy la carga va por la 3560 2 (Rojas). Por otro lado, para lo requerido por el CIAT, se cargaron perfiles de Sta Fe y Cba de cartas de suelo publicadas.
 
 * En que orden?
+
 El orden es de N a S y de O a E
 
 * Quienes son las personas involucradas (directa o indirectamente)?
