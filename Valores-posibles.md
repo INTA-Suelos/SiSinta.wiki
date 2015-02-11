@@ -8,8 +8,8 @@ analitico_humedad| | | |
 analitico_s| | | |
 analitico_t| | | |
 analitico_ph_pasta|0|14|3|12
-analitico_ph_h2o| | | |
-analitico_ph_kcl| | | |
+analitico_ph_h2o|0|14|3|12
+analitico_ph_kcl|0|14|2|12
 analitico_resistencia_pasta| | | |
 analitico_base_ca| | | |
 analitico_base_mg| | | |
