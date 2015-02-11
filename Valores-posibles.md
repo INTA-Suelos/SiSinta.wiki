@@ -15,17 +15,17 @@ analitico_base_ca| | | |
 analitico_base_mg| | | |
 analitico_base_k| | | |
 analitico_base_na| | | |
-analitico_arcilla| | | |
+analitico_arcilla|0|100|0|70
 analitico_materia_organica_c| | | |
 analitico_materia_organica_n| | | |
-analitico_limo_2_20| | | |
-analitico_limo_2_50| | | |
-analitico_arena_muy_fina| | | |
-analitico_arena_fina| | | |
-analitico_arena_media| | | |
-analitico_arena_gruesa| | | |
-analitico_arena_muy_gruesa| | | |
-analitico_ca_co3| | | |
+analitico_limo_2_20|0|100|0|80
+analitico_limo_2_50|0|100|0|80
+analitico_arena_muy_fina|0|100||
+analitico_arena_fina|0|100||
+analitico_arena_media|0|100| |
+analitico_arena_gruesa|0|100| |
+analitico_arena_muy_gruesa|0|100| |
+analitico_ca_co3|0|100| |
 analitico_agua_15_atm| | | |
 analitico_agua_util| | | |
 analitico_conductividad| | | |
@@ -33,6 +33,6 @@ analitico_h| | | |
 analitico_saturacion_t| | | |
 analitico_saturacion_s_h| | | |
 analitico_densidad_aparente| | | |
-analitico_profundidad_muestra| | | |
+analitico_profundidad_muestra|0|500|0|200
 analitico_agua_3_atm| | | |
 analitico_materia_organica_cn| | | |
