@@ -28,11 +28,11 @@ analitico_arena_muy_gruesa|0|100| |
 analitico_ca_co3|0|100| |
 analitico_agua_15_atm|0|100|0|50
 analitico_agua_util|0|100| |
-analitico_conductividad| | | |
+analitico_conductividad|0|50|0|20
 analitico_h| | | |
 analitico_saturacion_t| | | |
 analitico_saturacion_s_h| | | |
-analitico_densidad_aparente| | | |
+analitico_densidad_aparente|0|3|0.5|2
 analitico_profundidad_muestra|0|500|0|200
 analitico_agua_3_atm|0|100| |
 analitico_materia_organica_cn| | | |
