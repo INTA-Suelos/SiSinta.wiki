@@ -16,8 +16,8 @@ analitico_base_mg|0|100|0|20
 analitico_base_k|0|100|0|20
 analitico_base_na|0|100|0|50
 analitico_arcilla|0|100|0|70
-analitico_materia_organica_c|0|60| |
-analitico_materia_organica_n|0|10| |
+analitico_materia_organica_c|0|50| |
+analitico_materia_organica_n|0|5| |
 analitico_limo_2_20|0|100|0|80
 analitico_limo_2_50|0|100|0|80
 analitico_arena_muy_fina|0|100||
@@ -35,4 +35,4 @@ analitico_saturacion_s_h| | | |
 analitico_densidad_aparente|0|3|0.5|2
 analitico_profundidad_muestra|0|500|0|200
 analitico_agua_3_atm|0|100| |
-analitico_materia_organica_cn| | | |
+analitico_materia_organica_cn|0|50|6|15
