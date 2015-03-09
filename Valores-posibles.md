@@ -10,7 +10,7 @@ analitico_t|0|| |
 analitico_ph_pasta|0|14|3|12
 analitico_ph_h2o|0|14|3|12
 analitico_ph_kcl|0|14|2|12
-analitico_resistencia_pasta| | | |
+analitico_resistencia_pasta|0|10000 | |
 analitico_base_ca|0|100|0|50
 analitico_base_mg|0|100|0|20
 analitico_base_k|0|100|0|20
